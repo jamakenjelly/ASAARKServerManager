@@ -13,6 +13,14 @@ The manager runs on .NET 8. It is included in the download and in the upgrade (a
 
 The manager checks this page for a newer version by itself and offers an upgrade button when there is one.
 
+## Recent changes
+
+- **Server window icons:** each server's own window shows ASE (square) or ASA (round), green for PVE and orange for PVP, so the servers can be told apart on the taskbar.
+- **Profile edits stay until you save:** change settings in one profile, look at other profiles, come back and the changes are still there. They are written when you click Save or start the server.
+- **Custom maps:** maps added with + Map stay in the map list for every profile, and each map is listed once.
+- **More maps:** Bjarnheim (needs mod 1376189), Dragontopia and Svartalfheim (needs mod 962796). Picking a map that needs a mod fills in Active Map Mod when it is empty.
+- **AsaApi cache watch** (Global Settings tick): if AsaApi cannot get its cache, AsaApi and the ASA Api Utils and MX-E Ark Shop UI mods are switched off for that server, one Discord message is posted and the server restarts without the API. At the next restart they are switched back on; if the cache then downloads, a success message is posted.
+
 ## Screenshots
 
 **The manager** - all server profiles as tabs, Task Status for Auto Backup / Auto Update (PVE and PVP), Server Monitor, a Check for manager updates button, Default and Light themes.
